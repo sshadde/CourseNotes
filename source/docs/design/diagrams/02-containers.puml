@@ -1,0 +1,45 @@
+@startuml
+!pragma layout smetana
+skinparam defaultFontName Segoe UI
+skinparam defaultFontSize 15
+skinparam shadowing false
+skinparam backgroundColor #FFFFFF
+skinparam ArrowColor #395979
+skinparam componentStyle rectangle
+skinparam packageBackgroundColor #F1F5F9
+skinparam componentBackgroundColor #E6F0FC
+skinparam componentBorderColor #395979
+skinparam classBackgroundColor #F1F6FC
+skinparam classBorderColor #395979
+top to bottom direction
+title C2. Контейнеры и границы доверия
+
+actor "Владелец" as Owner
+package "Система заметок" {
+  package "Устройство или профиль А" {
+    component "Клиент А\nPython / Qt Widgets" as ClientA <<client>>
+    database "SQLite А\nВерсии, очередь, курсор" as DbA <<data>>
+    ClientA --> DbA : SQL
+  }
+  package "Устройство или профиль Б" {
+    component "Клиент Б\nPython / Qt Widgets" as ClientB <<client>>
+    database "SQLite Б\nВерсии, очередь, курсор" as DbB <<data>>
+    ClientB --> DbB : SQL
+  }
+  package "Серверная зона" {
+    component "API обмена\nFastAPI / Uvicorn" as Gateway <<service>>
+    database "SQLite сервера\nУстройства, ревизии, журнал" as ServerDb <<data>>
+    Gateway --> ServerDb : SQL\nжурнал
+  }
+}
+Owner --> ClientA : Интерфейс
+Owner --> ClientB : Интерфейс
+ClientA --> Gateway : HTTPS + токен А
+ClientB --> Gateway : HTTPS + токен Б
+
+legend bottom
+  client и service – выполняемые процессы; data – локальное хранилище.
+  Пакеты А, Б и сервера обозначают отдельные границы доверия.
+  По HTTPS идут защищённый заголовок, шифротексты и метаданные.
+endlegend
+@enduml

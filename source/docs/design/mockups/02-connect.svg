@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="530" height="207" viewBox="0 0 530 207" role="img" aria-labelledby="title">
+  <title id="title">Макет подключения к общему хранилищу</title>
+  <rect width="530" height="207" fill="#fff"/>
+  <g font-family="Segoe UI, sans-serif" font-size="13" fill="#17283e">
+    <text x="12" y="24" font-size="16" font-weight="bold">Профили заметок</text>
+    <rect x="12" y="36" width="242" height="94" rx="5" fill="#f1f5f9" stroke="#395979"/>
+    <text x="23" y="55" font-weight="bold">Синхронизация</text>
+    <text x="23" y="76">Включить синхронизацию</text>
+    <text x="23" y="97">Пригласить устройство…</text>
+    <text x="23" y="118">Подключиться к хранилищу…</text>
+    <text x="12" y="151">Приглашение для своего ПК или общей локальной сети.</text>
+    <text x="12" y="173">При подключении выберите файл .notesinvite и имя профиля.</text>
+    <text x="12" y="195">Введите пароль общего хранилища.</text>
+  </g>
+</svg>

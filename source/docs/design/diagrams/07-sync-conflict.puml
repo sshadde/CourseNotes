@@ -1,0 +1,50 @@
+@startuml
+!pragma layout smetana
+skinparam defaultFontName Segoe UI
+skinparam defaultFontSize 15
+skinparam shadowing false
+skinparam backgroundColor #FFFFFF
+skinparam ArrowColor #395979
+skinparam componentStyle rectangle
+skinparam packageBackgroundColor #F1F5F9
+skinparam componentBackgroundColor #E6F0FC
+skinparam componentBorderColor #395979
+skinparam classBackgroundColor #F1F6FC
+skinparam classBorderColor #395979
+title Обмен изменениями и разрешение конфликта
+
+participant "Клиент А" as A
+participant "Сервис обмена" as API
+database "SQLite сервера" as DB
+participant "Клиент Б" as B
+
+note over A,B : А и Б независимо исправили версию № 1 одной заметки
+A -> API : Отправить правку А из версии № 1
+API -> DB : Сохранить версию № 2\nи присвоить правке номер в журнале
+DB --> API : Запись сохранена
+API -x A : Подтверждение потерялось
+A -> API : Повторить отправку той же правки А
+API -> DB : Найти уже принятую правку по её ID
+DB --> API : Версия № 2 и прежний номер события
+API --> A : Подтвердить без повторной записи
+
+B -> API : Отправить правку Б из версии № 1
+API -> DB : Сверить исходную версию с текущей
+DB --> API : Текущая версия № 2
+API --> B : Сообщить о конфликте и прислать версию № 2
+B -> B : Показать обе версии владельцу\nВладелец выбирает или объединяет текст
+B -> API : Отправить итог на основе версии № 2
+alt На сервере по-прежнему версия № 2
+  API -> DB : Сохранить итог как версию № 3
+  API --> B : Подтвердить сохранение
+  A -> API : Запросить события после последнего полученного
+  API --> A : Передать итоговую версию № 3
+  A -> A : Применить итог и запомнить\nномер последнего полученного события
+else На сервере появилась более новая версия
+  API --> B : Передать новую версию для сравнения
+  B -> B : Сохранить выбор и снова предложить сравнение
+else Номер версии на сервере ниже, чем у Б
+  API --> B : Сообщить, что версия на сервере отстаёт
+  B -> B : Остановить обмен, сохранив очередь\nи позицию в журнале
+end
+@enduml

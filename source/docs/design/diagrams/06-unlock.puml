@@ -1,0 +1,47 @@
+@startuml
+!pragma layout smetana
+skinparam defaultFontName Segoe UI
+skinparam defaultFontSize 15
+skinparam shadowing false
+skinparam backgroundColor #FFFFFF
+skinparam ArrowColor #395979
+skinparam componentStyle rectangle
+skinparam packageBackgroundColor #F1F5F9
+skinparam componentBackgroundColor #E6F0FC
+skinparam componentBorderColor #395979
+skinparam classBackgroundColor #F1F6FC
+skinparam classBorderColor #395979
+title Разблокировка профиля и подключение устройства
+
+actor "Владелец" as Owner
+participant "Настольный клиент" as Client
+participant "Фоновая разблокировка" as Worker
+database "SQLite профиля" as DB
+participant "Сервис обмена" as API
+
+Owner -> Client : Выбрать профиль или открыть приглашение
+Owner -> Client : Ввести пароль
+Client -> Worker : Начать разблокировку
+alt Открытие существующего профиля
+  Worker -> DB : Прочитать заголовок хранилища
+  DB --> Worker : Защищённый заголовок
+else Первое подключение устройства Б
+  Worker -> API : Запросить заголовок с ключом доступа Б
+  API --> Worker : Защищённый заголовок
+end
+Worker -> Worker : Проверить формат заголовка\nПолучить ключ из пароля (Argon2id)
+Worker -> Worker : Расшифровать ключ защиты заметок\nи проверить целостность (AES-GCM)
+alt Проверка прошла, открытие не отменено
+  opt Первое подключение устройства Б
+    Worker -> DB : Сохранить заголовок и настройки обмена
+  end
+  Worker --> Client : Открытый сеанс, ключ заметок в памяти
+  Client --> Owner : Открыть редактор заметок
+  opt Первое подключение устройства Б
+    Client -> API : Запросить изменения с начала журнала
+  end
+else Неверный пароль, повреждение данных или отмена
+  Worker --> Client : Открытие не завершено
+  Client --> Owner : Хранилище остаётся закрытым
+end
+@enduml

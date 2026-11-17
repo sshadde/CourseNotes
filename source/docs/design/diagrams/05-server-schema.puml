@@ -1,0 +1,58 @@
+@startuml
+!pragma layout smetana
+skinparam defaultFontName Segoe UI
+skinparam defaultFontSize 15
+skinparam shadowing false
+skinparam backgroundColor #FFFFFF
+skinparam ArrowColor #395979
+skinparam componentStyle rectangle
+skinparam packageBackgroundColor #F1F5F9
+skinparam componentBackgroundColor #E6F0FC
+skinparam componentBorderColor #395979
+skinparam classBackgroundColor #F1F6FC
+skinparam classBorderColor #395979
+top to bottom direction
+title Логическая схема серверной БД
+
+class "owners" as Owner <<table>> {
+  owner_id [PK]
+  created_at_ms
+}
+class "vaults" as Vault <<table>> {
+  vault_id [PK]
+  owner_id [FK, UQ]
+}
+class "vault_headers" as Header <<table>> {
+  vault_id [PK, FK]
+  format_version
+  kdf_salt, wrap_nonce, wrapped_dek
+}
+class "devices" as Devices <<table>> {
+  vault_id + device_id [PK]
+  token_digest [UQ]
+  issued_at_ms, revoked_at_ms
+}
+class "changes" as Changes <<table>> {
+  seq [PK]
+  vault_id, device_id [FK]
+  note_id, operation_id, version_id
+  base_revision, revision, accepted_at_ms
+  kind, format_version
+  writer_epoch, nonce, ciphertext
+}
+class "note_heads" as Heads <<table>> {
+  vault_id + note_id [PK]
+  change_seq [FK вместе с PK]
+}
+Owner "1" -- "0..1" Vault
+Vault "1" -- "0..1" Header
+Vault "1" -- "0..*" Devices
+Header "1" -- "0..*" Changes
+Devices "1" -- "0..*" Changes : автор операции
+Changes "1" -- "0..1" Heads : указатель на текущую версию
+
+legend bottom
+  PK – первичный ключ, FK – внешний ключ, UQ – уникальное поле.
+  Журнал changes одновременно хранит версии и подтверждения операций.
+endlegend
+@enduml

@@ -1,0 +1,51 @@
+@startuml
+!pragma layout smetana
+skinparam defaultFontName Segoe UI
+skinparam defaultFontSize 15
+skinparam shadowing false
+skinparam backgroundColor #FFFFFF
+skinparam ArrowColor #395979
+skinparam componentStyle rectangle
+skinparam packageBackgroundColor #F1F5F9
+skinparam componentBackgroundColor #E6F0FC
+skinparam componentBorderColor #395979
+skinparam classBackgroundColor #F1F6FC
+skinparam classBorderColor #395979
+top to bottom direction
+title C3. Компоненты настольного клиента
+
+actor "Владелец" as Owner
+package "Клиент А или Б" {
+  component "Окна и редактор\nQt Widgets" as UI <<ui>>
+  component "Сценарии приложения\nСохранение, поиск, блокировка" as Flows <<application>>
+  component "Предметные правила\nЗаметка, ревизия, конфликт" as Rules <<domain>>
+  component "Сеанс доступа\nКлючи и поиск в памяти" as Session <<application>>
+  component "Координатор обмена\nФоновый работник" as Sync <<application>>
+  component "Репозиторий\nТранзакции SQLite" as Repo <<adapter>>
+  component "Защита формата\nArgon2id и AEAD" as Crypto <<adapter>>
+  component "Локальный классификатор\nscikit-learn Pipeline" as Model <<adapter>>
+  component "HTTP-клиент\nHTTPX и проверка TLS" as Transport <<adapter>>
+}
+database "SQLite профиля" as DB <<data>>
+component "Сервис обмена" as API <<service>>
+
+Owner --> UI
+UI --> Flows : Команда и результат
+Flows --> Rules : Проверяет изменения
+Flows --> Session : Сеанс и поиск
+Flows --> Repo : Сохраняет версию
+Flows --> Model : Предлагает тег
+Flows --> Sync : Запрашивает обмен
+Session --> Crypto : Разблокирует, защищает записи
+Sync --> Rules : Ревизии
+Sync --> Repo : Очередь и курсор
+Sync --> Session : Проверяет версии
+Sync --> Transport : Отправляет и получает
+Repo --> DB : SQL
+Transport --> API : HTTPS
+
+legend bottom
+  ui – представление; application – сценарии и оркестрация; domain – правила.
+  adapter – взаимодействие с библиотекой или хранилищем.
+endlegend
+@enduml
