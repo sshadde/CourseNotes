@@ -1,0 +1,696 @@
+{
+  "version": "tag-v1",
+  "corpus_sha256": "1add2883e45988d76e73f9f63c693a930d2de0ceccfb83b4d4b3001848f1a21d",
+  "split_sha256": "71cb813db65aa0b1d69284f1c5c8bb0a16c9331462ff6dac79f9985b3cd486ae",
+  "artifact_sha256": "47150c468651eb32d980e78985c9c6b7b6f985cfe902eed3523a07957d650638",
+  "artifact_bytes": 1395769,
+  "versions": {
+    "scikit-learn": "1.9.1",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1"
+  },
+  "validation_dummy_macro_f1": 0.09558823529411764,
+  "winner": {
+    "family": "multinomial_nb",
+    "analyzer": "char_wb",
+    "ngrams": [
+      3,
+      5
+    ],
+    "min_df": 1,
+    "parameters": {
+      "alpha": 0.1
+    },
+    "vocabulary_size": 13314,
+    "validation_macro_f1": 0.9285073260073259
+  },
+  "threshold_choice": {
+    "threshold": 0.9,
+    "total": 55,
+    "offered": 39,
+    "correct": 37,
+    "coverage": 0.7090909090909091,
+    "accuracy_when_offered": 0.9487179487179487,
+    "refusal_total": 38,
+    "refusal_false_offers": 1,
+    "admissible": true
+  },
+  "threshold_grid": [
+    {
+      "threshold": 0.5,
+      "total": 55,
+      "offered": 52,
+      "correct": 49,
+      "coverage": 0.9454545454545454,
+      "accuracy_when_offered": 0.9423076923076923,
+      "refusal_total": 38,
+      "refusal_false_offers": 27,
+      "admissible": false
+    },
+    {
+      "threshold": 0.55,
+      "total": 55,
+      "offered": 52,
+      "correct": 49,
+      "coverage": 0.9454545454545454,
+      "accuracy_when_offered": 0.9423076923076923,
+      "refusal_total": 38,
+      "refusal_false_offers": 22,
+      "admissible": false
+    },
+    {
+      "threshold": 0.6,
+      "total": 55,
+      "offered": 51,
+      "correct": 48,
+      "coverage": 0.9272727272727272,
+      "accuracy_when_offered": 0.9411764705882353,
+      "refusal_total": 38,
+      "refusal_false_offers": 18,
+      "admissible": false
+    },
+    {
+      "threshold": 0.65,
+      "total": 55,
+      "offered": 50,
+      "correct": 48,
+      "coverage": 0.9090909090909091,
+      "accuracy_when_offered": 0.96,
+      "refusal_total": 38,
+      "refusal_false_offers": 12,
+      "admissible": false
+    },
+    {
+      "threshold": 0.7,
+      "total": 55,
+      "offered": 50,
+      "correct": 48,
+      "coverage": 0.9090909090909091,
+      "accuracy_when_offered": 0.96,
+      "refusal_total": 38,
+      "refusal_false_offers": 11,
+      "admissible": false
+    },
+    {
+      "threshold": 0.75,
+      "total": 55,
+      "offered": 49,
+      "correct": 47,
+      "coverage": 0.8909090909090909,
+      "accuracy_when_offered": 0.9591836734693877,
+      "refusal_total": 38,
+      "refusal_false_offers": 7,
+      "admissible": false
+    },
+    {
+      "threshold": 0.8,
+      "total": 55,
+      "offered": 46,
+      "correct": 44,
+      "coverage": 0.8363636363636363,
+      "accuracy_when_offered": 0.9565217391304348,
+      "refusal_total": 38,
+      "refusal_false_offers": 5,
+      "admissible": false
+    },
+    {
+      "threshold": 0.85,
+      "total": 55,
+      "offered": 45,
+      "correct": 43,
+      "coverage": 0.8181818181818182,
+      "accuracy_when_offered": 0.9555555555555556,
+      "refusal_total": 38,
+      "refusal_false_offers": 4,
+      "admissible": false
+    },
+    {
+      "threshold": 0.9,
+      "total": 55,
+      "offered": 39,
+      "correct": 37,
+      "coverage": 0.7090909090909091,
+      "accuracy_when_offered": 0.9487179487179487,
+      "refusal_total": 38,
+      "refusal_false_offers": 1,
+      "admissible": true
+    },
+    {
+      "threshold": 0.95,
+      "total": 55,
+      "offered": 37,
+      "correct": 36,
+      "coverage": 0.6727272727272727,
+      "accuracy_when_offered": 0.972972972972973,
+      "refusal_total": 38,
+      "refusal_false_offers": 0,
+      "admissible": true
+    }
+  ],
+  "model_grid": [
+    {
+      "family": "logistic",
+      "analyzer": "word",
+      "ngrams": [
+        1,
+        1
+      ],
+      "min_df": 1,
+      "parameters": {
+        "C": 0.1,
+        "max_iter": 1000,
+        "random_state": 42
+      },
+      "vocabulary_size": 1418,
+      "validation_macro_f1": 0.7984350132625995
+    },
+    {
+      "family": "logistic",
+      "analyzer": "word",
+      "ngrams": [
+        1,
+        1
+      ],
+      "min_df": 1,
+      "parameters": {
+        "C": 1,
+        "max_iter": 1000,
+        "random_state": 42
+      },
+      "vocabulary_size": 1418,
+      "validation_macro_f1": 0.7939976689976691
+    },
+    {
+      "family": "logistic",
+      "analyzer": "word",
+      "ngrams": [
+        1,
+        1
+      ],
+      "min_df": 1,
+      "parameters": {
+        "C": 10,
+        "max_iter": 1000,
+        "random_state": 42
+      },
+      "vocabulary_size": 1418,
+      "validation_macro_f1": 0.8336993119601815
+    },
+    {
+      "family": "logistic",
+      "analyzer": "word",
+      "ngrams": [
+        1,
+        1
+      ],
+      "min_df": 2,
+      "parameters": {
+        "C": 0.1,
+        "max_iter": 1000,
+        "random_state": 42
+      },
+      "vocabulary_size": 344,
+      "validation_macro_f1": 0.7472855879752431
+    },
+    {
+      "family": "logistic",
+      "analyzer": "word",
+      "ngrams": [
+        1,
+        1
+      ],
+      "min_df": 2,
+      "parameters": {
+        "C": 1,
+        "max_iter": 1000,
+        "random_state": 42
+      },
+      "vocabulary_size": 344,
+      "validation_macro_f1": 0.7557181005456867
+    },
+    {
+      "family": "logistic",
+      "analyzer": "word",
+      "ngrams": [
+        1,
+        1
+      ],
+      "min_df": 2,
+      "parameters": {
+        "C": 10,
+        "max_iter": 1000,
+        "random_state": 42
+      },
+      "vocabulary_size": 344,
+      "validation_macro_f1": 0.8126778671828727
+    },
+    {
+      "family": "logistic",
+      "analyzer": "word",
+      "ngrams": [
+        1,
+        2
+      ],
+      "min_df": 1,
+      "parameters": {
+        "C": 0.1,
+        "max_iter": 1000,
+        "random_state": 42
+      },
+      "vocabulary_size": 3830,
+      "validation_macro_f1": 0.8220238095238095
+    },
+    {
+      "family": "logistic",
+      "analyzer": "word",
+      "ngrams": [
+        1,
+        2
+      ],
+      "min_df": 1,
+      "parameters": {
+        "C": 1,
+        "max_iter": 1000,
+        "random_state": 42
+      },
+      "vocabulary_size": 3830,
+      "validation_macro_f1": 0.8113460613460612
+    },
+    {
+      "family": "logistic",
+      "analyzer": "word",
+      "ngrams": [
+        1,
+        2
+      ],
+      "min_df": 1,
+      "parameters": {
+        "C": 10,
+        "max_iter": 1000,
+        "random_state": 42
+      },
+      "vocabulary_size": 3830,
+      "validation_macro_f1": 0.8132284382284383
+    },
+    {
+      "family": "logistic",
+      "analyzer": "word",
+      "ngrams": [
+        1,
+        2
+      ],
+      "min_df": 2,
+      "parameters": {
+        "C": 0.1,
+        "max_iter": 1000,
+        "random_state": 42
+      },
+      "vocabulary_size": 460,
+      "validation_macro_f1": 0.7874365391745815
+    },
+    {
+      "family": "logistic",
+      "analyzer": "word",
+      "ngrams": [
+        1,
+        2
+      ],
+      "min_df": 2,
+      "parameters": {
+        "C": 1,
+        "max_iter": 1000,
+        "random_state": 42
+      },
+      "vocabulary_size": 460,
+      "validation_macro_f1": 0.7934102934102933
+    },
+    {
+      "family": "logistic",
+      "analyzer": "word",
+      "ngrams": [
+        1,
+        2
+      ],
+      "min_df": 2,
+      "parameters": {
+        "C": 10,
+        "max_iter": 1000,
+        "random_state": 42
+      },
+      "vocabulary_size": 460,
+      "validation_macro_f1": 0.8339010218393107
+    },
+    {
+      "family": "logistic",
+      "analyzer": "char_wb",
+      "ngrams": [
+        3,
+        5
+      ],
+      "min_df": 1,
+      "parameters": {
+        "C": 0.1,
+        "max_iter": 1000,
+        "random_state": 42
+      },
+      "vocabulary_size": 13314,
+      "validation_macro_f1": 0.8864461057555687
+    },
+    {
+      "family": "logistic",
+      "analyzer": "char_wb",
+      "ngrams": [
+        3,
+        5
+      ],
+      "min_df": 1,
+      "parameters": {
+        "C": 1,
+        "max_iter": 1000,
+        "random_state": 42
+      },
+      "vocabulary_size": 13314,
+      "validation_macro_f1": 0.9056768749863379
+    },
+    {
+      "family": "logistic",
+      "analyzer": "char_wb",
+      "ngrams": [
+        3,
+        5
+      ],
+      "min_df": 1,
+      "parameters": {
+        "C": 10,
+        "max_iter": 1000,
+        "random_state": 42
+      },
+      "vocabulary_size": 13314,
+      "validation_macro_f1": 0.9056768749863379
+    },
+    {
+      "family": "logistic",
+      "analyzer": "char_wb",
+      "ngrams": [
+        3,
+        5
+      ],
+      "min_df": 2,
+      "parameters": {
+        "C": 0.1,
+        "max_iter": 1000,
+        "random_state": 42
+      },
+      "vocabulary_size": 5950,
+      "validation_macro_f1": 0.8864461057555687
+    },
+    {
+      "family": "logistic",
+      "analyzer": "char_wb",
+      "ngrams": [
+        3,
+        5
+      ],
+      "min_df": 2,
+      "parameters": {
+        "C": 1,
+        "max_iter": 1000,
+        "random_state": 42
+      },
+      "vocabulary_size": 5950,
+      "validation_macro_f1": 0.8858496732026144
+    },
+    {
+      "family": "logistic",
+      "analyzer": "char_wb",
+      "ngrams": [
+        3,
+        5
+      ],
+      "min_df": 2,
+      "parameters": {
+        "C": 10,
+        "max_iter": 1000,
+        "random_state": 42
+      },
+      "vocabulary_size": 5950,
+      "validation_macro_f1": 0.9060633484162895
+    },
+    {
+      "family": "multinomial_nb",
+      "analyzer": "word",
+      "ngrams": [
+        1,
+        1
+      ],
+      "min_df": 1,
+      "parameters": {
+        "alpha": 0.1
+      },
+      "vocabulary_size": 1418,
+      "validation_macro_f1": 0.8773567119155354
+    },
+    {
+      "family": "multinomial_nb",
+      "analyzer": "word",
+      "ngrams": [
+        1,
+        1
+      ],
+      "min_df": 1,
+      "parameters": {
+        "alpha": 0.5
+      },
+      "vocabulary_size": 1418,
+      "validation_macro_f1": 0.8909709926333967
+    },
+    {
+      "family": "multinomial_nb",
+      "analyzer": "word",
+      "ngrams": [
+        1,
+        1
+      ],
+      "min_df": 1,
+      "parameters": {
+        "alpha": 1
+      },
+      "vocabulary_size": 1418,
+      "validation_macro_f1": 0.8909709926333967
+    },
+    {
+      "family": "multinomial_nb",
+      "analyzer": "word",
+      "ngrams": [
+        1,
+        1
+      ],
+      "min_df": 2,
+      "parameters": {
+        "alpha": 0.1
+      },
+      "vocabulary_size": 344,
+      "validation_macro_f1": 0.8152958152958152
+    },
+    {
+      "family": "multinomial_nb",
+      "analyzer": "word",
+      "ngrams": [
+        1,
+        1
+      ],
+      "min_df": 2,
+      "parameters": {
+        "alpha": 0.5
+      },
+      "vocabulary_size": 344,
+      "validation_macro_f1": 0.8126778671828727
+    },
+    {
+      "family": "multinomial_nb",
+      "analyzer": "word",
+      "ngrams": [
+        1,
+        1
+      ],
+      "min_df": 2,
+      "parameters": {
+        "alpha": 1
+      },
+      "vocabulary_size": 344,
+      "validation_macro_f1": 0.8126778671828727
+    },
+    {
+      "family": "multinomial_nb",
+      "analyzer": "word",
+      "ngrams": [
+        1,
+        2
+      ],
+      "min_df": 1,
+      "parameters": {
+        "alpha": 0.1
+      },
+      "vocabulary_size": 3830,
+      "validation_macro_f1": 0.8764938684503901
+    },
+    {
+      "family": "multinomial_nb",
+      "analyzer": "word",
+      "ngrams": [
+        1,
+        2
+      ],
+      "min_df": 1,
+      "parameters": {
+        "alpha": 0.5
+      },
+      "vocabulary_size": 3830,
+      "validation_macro_f1": 0.8551010101010101
+    },
+    {
+      "family": "multinomial_nb",
+      "analyzer": "word",
+      "ngrams": [
+        1,
+        2
+      ],
+      "min_df": 1,
+      "parameters": {
+        "alpha": 1
+      },
+      "vocabulary_size": 3830,
+      "validation_macro_f1": 0.8531168831168832
+    },
+    {
+      "family": "multinomial_nb",
+      "analyzer": "word",
+      "ngrams": [
+        1,
+        2
+      ],
+      "min_df": 2,
+      "parameters": {
+        "alpha": 0.1
+      },
+      "vocabulary_size": 460,
+      "validation_macro_f1": 0.8135146103896105
+    },
+    {
+      "family": "multinomial_nb",
+      "analyzer": "word",
+      "ngrams": [
+        1,
+        2
+      ],
+      "min_df": 2,
+      "parameters": {
+        "alpha": 0.5
+      },
+      "vocabulary_size": 460,
+      "validation_macro_f1": 0.8335011065895623
+    },
+    {
+      "family": "multinomial_nb",
+      "analyzer": "word",
+      "ngrams": [
+        1,
+        2
+      ],
+      "min_df": 2,
+      "parameters": {
+        "alpha": 1
+      },
+      "vocabulary_size": 460,
+      "validation_macro_f1": 0.8335011065895623
+    },
+    {
+      "family": "multinomial_nb",
+      "analyzer": "char_wb",
+      "ngrams": [
+        3,
+        5
+      ],
+      "min_df": 1,
+      "parameters": {
+        "alpha": 0.1
+      },
+      "vocabulary_size": 13314,
+      "validation_macro_f1": 0.9285073260073259
+    },
+    {
+      "family": "multinomial_nb",
+      "analyzer": "char_wb",
+      "ngrams": [
+        3,
+        5
+      ],
+      "min_df": 1,
+      "parameters": {
+        "alpha": 0.5
+      },
+      "vocabulary_size": 13314,
+      "validation_macro_f1": 0.9075011944577162
+    },
+    {
+      "family": "multinomial_nb",
+      "analyzer": "char_wb",
+      "ngrams": [
+        3,
+        5
+      ],
+      "min_df": 1,
+      "parameters": {
+        "alpha": 1
+      },
+      "vocabulary_size": 13314,
+      "validation_macro_f1": 0.9056768749863379
+    },
+    {
+      "family": "multinomial_nb",
+      "analyzer": "char_wb",
+      "ngrams": [
+        3,
+        5
+      ],
+      "min_df": 2,
+      "parameters": {
+        "alpha": 0.1
+      },
+      "vocabulary_size": 5950,
+      "validation_macro_f1": 0.9056768749863379
+    },
+    {
+      "family": "multinomial_nb",
+      "analyzer": "char_wb",
+      "ngrams": [
+        3,
+        5
+      ],
+      "min_df": 2,
+      "parameters": {
+        "alpha": 0.5
+      },
+      "vocabulary_size": 5950,
+      "validation_macro_f1": 0.9056768749863379
+    },
+    {
+      "family": "multinomial_nb",
+      "analyzer": "char_wb",
+      "ngrams": [
+        3,
+        5
+      ],
+      "min_df": 2,
+      "parameters": {
+        "alpha": 1
+      },
+      "vocabulary_size": 5950,
+      "validation_macro_f1": 0.9056768749863379
+    }
+  ],
+  "reload_comparison": {
+    "examples": 93,
+    "max_probability_difference": 6.661338147750939e-15
+  }
+}

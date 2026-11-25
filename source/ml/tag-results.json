@@ -1,0 +1,639 @@
+{
+  "labels": [
+    "Поездки",
+    "Покупки",
+    "Спорт",
+    "Учёба"
+  ],
+  "test_total": 55,
+  "classification": {
+    "Поездки": {
+      "precision": 0.9230769230769231,
+      "recall": 0.9230769230769231,
+      "f1-score": 0.9230769230769231,
+      "support": 13.0
+    },
+    "Покупки": {
+      "precision": 0.9285714285714286,
+      "recall": 1.0,
+      "f1-score": 0.9629629629629629,
+      "support": 13.0
+    },
+    "Спорт": {
+      "precision": 0.9411764705882353,
+      "recall": 1.0,
+      "f1-score": 0.9696969696969697,
+      "support": 16.0
+    },
+    "Учёба": {
+      "precision": 1.0,
+      "recall": 0.8461538461538461,
+      "f1-score": 0.9166666666666666,
+      "support": 13.0
+    },
+    "accuracy": 0.9454545454545454,
+    "macro avg": {
+      "precision": 0.9482062055591467,
+      "recall": 0.9423076923076924,
+      "f1-score": 0.9431008806008806,
+      "support": 55.0
+    },
+    "weighted avg": {
+      "precision": 0.9478227654698244,
+      "recall": 0.9454545454545454,
+      "f1-score": 0.9445515763697582,
+      "support": 55.0
+    }
+  },
+  "dummy": {
+    "Поездки": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 13.0
+    },
+    "Покупки": {
+      "precision": 0.23636363636363636,
+      "recall": 1.0,
+      "f1-score": 0.38235294117647056,
+      "support": 13.0
+    },
+    "Спорт": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 16.0
+    },
+    "Учёба": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 13.0
+    },
+    "accuracy": 0.23636363636363636,
+    "macro avg": {
+      "precision": 0.05909090909090909,
+      "recall": 0.25,
+      "f1-score": 0.09558823529411764,
+      "support": 55.0
+    },
+    "weighted avg": {
+      "precision": 0.05586776859504132,
+      "recall": 0.23636363636363636,
+      "f1-score": 0.09037433155080214,
+      "support": 55.0
+    }
+  },
+  "confusion_true_rows_predicted_columns": [
+    [
+      12,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      13,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      16,
+      0
+    ],
+    [
+      1,
+      0,
+      1,
+      11
+    ]
+  ],
+  "threshold": 0.9,
+  "suggestions": {
+    "total": 55,
+    "offered": 40,
+    "correct": 40,
+    "coverage": 0.7272727272727273,
+    "accuracy_when_offered": 1.0
+  },
+  "refusal": {
+    "Вне тем": {
+      "total": 22,
+      "false_offers": 2
+    },
+    "Неоднозначно": {
+      "total": 12,
+      "false_offers": 4
+    }
+  },
+  "refusal_total": 34,
+  "refusal_false_offers": 6,
+  "test_predictions": [
+    {
+      "id": "M067",
+      "expected": "Покупки",
+      "raw": "Покупки",
+      "offered": "Покупки"
+    },
+    {
+      "id": "M068",
+      "expected": "Покупки",
+      "raw": "Покупки",
+      "offered": "Покупки"
+    },
+    {
+      "id": "M069",
+      "expected": "Покупки",
+      "raw": "Покупки",
+      "offered": "Покупки"
+    },
+    {
+      "id": "S040",
+      "expected": "Учёба",
+      "raw": "Учёба",
+      "offered": null
+    },
+    {
+      "id": "S041",
+      "expected": "Учёба",
+      "raw": "Учёба",
+      "offered": null
+    },
+    {
+      "id": "S042",
+      "expected": "Учёба",
+      "raw": "Учёба",
+      "offered": "Учёба"
+    },
+    {
+      "id": "A073",
+      "expected": "Спорт",
+      "raw": "Спорт",
+      "offered": "Спорт"
+    },
+    {
+      "id": "A074",
+      "expected": "Спорт",
+      "raw": "Спорт",
+      "offered": null
+    },
+    {
+      "id": "A075",
+      "expected": "Спорт",
+      "raw": "Спорт",
+      "offered": "Спорт"
+    },
+    {
+      "id": "M076",
+      "expected": "Покупки",
+      "raw": "Покупки",
+      "offered": "Покупки"
+    },
+    {
+      "id": "M077",
+      "expected": "Покупки",
+      "raw": "Покупки",
+      "offered": "Покупки"
+    },
+    {
+      "id": "M078",
+      "expected": "Покупки",
+      "raw": "Покупки",
+      "offered": null
+    },
+    {
+      "id": "P01",
+      "expected": "Учёба",
+      "raw": "Учёба",
+      "offered": "Учёба"
+    },
+    {
+      "id": "S001",
+      "expected": "Учёба",
+      "raw": "Учёба",
+      "offered": "Учёба"
+    },
+    {
+      "id": "S002",
+      "expected": "Учёба",
+      "raw": "Учёба",
+      "offered": null
+    },
+    {
+      "id": "S003",
+      "expected": "Учёба",
+      "raw": "Учёба",
+      "offered": null
+    },
+    {
+      "id": "M007",
+      "expected": "Покупки",
+      "raw": "Покупки",
+      "offered": "Покупки"
+    },
+    {
+      "id": "M008",
+      "expected": "Покупки",
+      "raw": "Покупки",
+      "offered": "Покупки"
+    },
+    {
+      "id": "M009",
+      "expected": "Покупки",
+      "raw": "Покупки",
+      "offered": "Покупки"
+    },
+    {
+      "id": "P09",
+      "expected": "Покупки",
+      "raw": "Покупки",
+      "offered": "Покупки"
+    },
+    {
+      "id": "A079",
+      "expected": "Спорт",
+      "raw": "Спорт",
+      "offered": "Спорт"
+    },
+    {
+      "id": "A080",
+      "expected": "Спорт",
+      "raw": "Спорт",
+      "offered": "Спорт"
+    },
+    {
+      "id": "A081",
+      "expected": "Спорт",
+      "raw": "Спорт",
+      "offered": null
+    },
+    {
+      "id": "S019",
+      "expected": "Учёба",
+      "raw": "Учёба",
+      "offered": null
+    },
+    {
+      "id": "S020",
+      "expected": "Учёба",
+      "raw": "Учёба",
+      "offered": "Учёба"
+    },
+    {
+      "id": "S021",
+      "expected": "Учёба",
+      "raw": "Спорт",
+      "offered": null
+    },
+    {
+      "id": "T019",
+      "expected": "Поездки",
+      "raw": "Покупки",
+      "offered": null
+    },
+    {
+      "id": "T020",
+      "expected": "Поездки",
+      "raw": "Поездки",
+      "offered": null
+    },
+    {
+      "id": "T021",
+      "expected": "Поездки",
+      "raw": "Поездки",
+      "offered": "Поездки"
+    },
+    {
+      "id": "M031",
+      "expected": "Покупки",
+      "raw": "Покупки",
+      "offered": "Покупки"
+    },
+    {
+      "id": "M032",
+      "expected": "Покупки",
+      "raw": "Покупки",
+      "offered": "Покупки"
+    },
+    {
+      "id": "M033",
+      "expected": "Покупки",
+      "raw": "Покупки",
+      "offered": "Покупки"
+    },
+    {
+      "id": "P18",
+      "expected": "Поездки",
+      "raw": "Поездки",
+      "offered": "Поездки"
+    },
+    {
+      "id": "T016",
+      "expected": "Поездки",
+      "raw": "Поездки",
+      "offered": "Поездки"
+    },
+    {
+      "id": "T017",
+      "expected": "Поездки",
+      "raw": "Поездки",
+      "offered": "Поездки"
+    },
+    {
+      "id": "T018",
+      "expected": "Поездки",
+      "raw": "Поездки",
+      "offered": "Поездки"
+    },
+    {
+      "id": "T082",
+      "expected": "Поездки",
+      "raw": "Поездки",
+      "offered": "Поездки"
+    },
+    {
+      "id": "T083",
+      "expected": "Поездки",
+      "raw": "Поездки",
+      "offered": "Поездки"
+    },
+    {
+      "id": "T084",
+      "expected": "Поездки",
+      "raw": "Поездки",
+      "offered": "Поездки"
+    },
+    {
+      "id": "A088",
+      "expected": "Спорт",
+      "raw": "Спорт",
+      "offered": "Спорт"
+    },
+    {
+      "id": "A089",
+      "expected": "Спорт",
+      "raw": "Спорт",
+      "offered": "Спорт"
+    },
+    {
+      "id": "A090",
+      "expected": "Спорт",
+      "raw": "Спорт",
+      "offered": "Спорт"
+    },
+    {
+      "id": "A076",
+      "expected": "Спорт",
+      "raw": "Спорт",
+      "offered": "Спорт"
+    },
+    {
+      "id": "A077",
+      "expected": "Спорт",
+      "raw": "Спорт",
+      "offered": null
+    },
+    {
+      "id": "A078",
+      "expected": "Спорт",
+      "raw": "Спорт",
+      "offered": "Спорт"
+    },
+    {
+      "id": "S061",
+      "expected": "Учёба",
+      "raw": "Поездки",
+      "offered": null
+    },
+    {
+      "id": "S062",
+      "expected": "Учёба",
+      "raw": "Учёба",
+      "offered": "Учёба"
+    },
+    {
+      "id": "S063",
+      "expected": "Учёба",
+      "raw": "Учёба",
+      "offered": "Учёба"
+    },
+    {
+      "id": "T028",
+      "expected": "Поездки",
+      "raw": "Поездки",
+      "offered": "Поездки"
+    },
+    {
+      "id": "T029",
+      "expected": "Поездки",
+      "raw": "Поездки",
+      "offered": "Поездки"
+    },
+    {
+      "id": "T030",
+      "expected": "Поездки",
+      "raw": "Поездки",
+      "offered": "Поездки"
+    },
+    {
+      "id": "A010",
+      "expected": "Спорт",
+      "raw": "Спорт",
+      "offered": "Спорт"
+    },
+    {
+      "id": "A011",
+      "expected": "Спорт",
+      "raw": "Спорт",
+      "offered": "Спорт"
+    },
+    {
+      "id": "A012",
+      "expected": "Спорт",
+      "raw": "Спорт",
+      "offered": null
+    },
+    {
+      "id": "P22",
+      "expected": "Спорт",
+      "raw": "Спорт",
+      "offered": null
+    }
+  ],
+  "refusal_predictions": [
+    {
+      "id": "R017",
+      "expected": "Вне тем",
+      "offered": null
+    },
+    {
+      "id": "R018",
+      "expected": "Вне тем",
+      "offered": null
+    },
+    {
+      "id": "R019",
+      "expected": "Вне тем",
+      "offered": null
+    },
+    {
+      "id": "R020",
+      "expected": "Вне тем",
+      "offered": null
+    },
+    {
+      "id": "R059",
+      "expected": "Неоднозначно",
+      "offered": "Учёба"
+    },
+    {
+      "id": "R060",
+      "expected": "Неоднозначно",
+      "offered": "Поездки"
+    },
+    {
+      "id": "R023",
+      "expected": "Вне тем",
+      "offered": null
+    },
+    {
+      "id": "R024",
+      "expected": "Вне тем",
+      "offered": null
+    },
+    {
+      "id": "R027",
+      "expected": "Вне тем",
+      "offered": null
+    },
+    {
+      "id": "R028",
+      "expected": "Вне тем",
+      "offered": null
+    },
+    {
+      "id": "R011",
+      "expected": "Вне тем",
+      "offered": null
+    },
+    {
+      "id": "R012",
+      "expected": "Вне тем",
+      "offered": null
+    },
+    {
+      "id": "R067",
+      "expected": "Неоднозначно",
+      "offered": null
+    },
+    {
+      "id": "R068",
+      "expected": "Неоднозначно",
+      "offered": null
+    },
+    {
+      "id": "R009",
+      "expected": "Вне тем",
+      "offered": null
+    },
+    {
+      "id": "R010",
+      "expected": "Вне тем",
+      "offered": null
+    },
+    {
+      "id": "R015",
+      "expected": "Вне тем",
+      "offered": "Покупки"
+    },
+    {
+      "id": "R016",
+      "expected": "Вне тем",
+      "offered": null
+    },
+    {
+      "id": "R063",
+      "expected": "Неоднозначно",
+      "offered": null
+    },
+    {
+      "id": "R064",
+      "expected": "Неоднозначно",
+      "offered": null
+    },
+    {
+      "id": "R047",
+      "expected": "Неоднозначно",
+      "offered": "Спорт"
+    },
+    {
+      "id": "R048",
+      "expected": "Неоднозначно",
+      "offered": null
+    },
+    {
+      "id": "R035",
+      "expected": "Вне тем",
+      "offered": null
+    },
+    {
+      "id": "R036",
+      "expected": "Вне тем",
+      "offered": null
+    },
+    {
+      "id": "R061",
+      "expected": "Неоднозначно",
+      "offered": "Спорт"
+    },
+    {
+      "id": "R062",
+      "expected": "Неоднозначно",
+      "offered": null
+    },
+    {
+      "id": "R031",
+      "expected": "Вне тем",
+      "offered": null
+    },
+    {
+      "id": "R032",
+      "expected": "Вне тем",
+      "offered": null
+    },
+    {
+      "id": "R049",
+      "expected": "Неоднозначно",
+      "offered": null
+    },
+    {
+      "id": "R050",
+      "expected": "Неоднозначно",
+      "offered": null
+    },
+    {
+      "id": "R021",
+      "expected": "Вне тем",
+      "offered": null
+    },
+    {
+      "id": "R022",
+      "expected": "Вне тем",
+      "offered": null
+    },
+    {
+      "id": "R039",
+      "expected": "Вне тем",
+      "offered": "Поездки"
+    },
+    {
+      "id": "R040",
+      "expected": "Вне тем",
+      "offered": null
+    }
+  ],
+  "version": "tag-v1",
+  "selection_sha256": "23514c7e04ce612c7415bf5008c681b835848c7c2ed5a97296c4edad12076fa3"
+}
