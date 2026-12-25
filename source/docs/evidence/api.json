@@ -1,0 +1,90 @@
+[
+  {
+    "method": "GET",
+    "path": "/v1/vaults/{vault_id}/header",
+    "status": 404,
+    "response": {
+      "code": "header_missing",
+      "message": "Хранилище ещё не зарегистрировано."
+    }
+  },
+  {
+    "method": "PUT",
+    "path": "/v1/vaults/{vault_id}/header",
+    "status": 201
+  },
+  {
+    "method": "PUT",
+    "path": "/v1/vaults/{vault_id}/header",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/v1/vaults/{vault_id}/operations",
+    "status": 201,
+    "response": {
+      "operation_id": "f42a6a67-5253-4922-a3d7-922a67d89827",
+      "note_id": "bbc4ca28-25c2-4c0f-abe5-5b3fa79d7abc",
+      "version_id": "d9e48425-0a6a-4bb3-85c0-b1947fa7d569",
+      "revision": 1,
+      "seq": 1
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/vaults/{vault_id}/operations",
+    "status": 200,
+    "response": {
+      "operation_id": "f42a6a67-5253-4922-a3d7-922a67d89827",
+      "note_id": "bbc4ca28-25c2-4c0f-abe5-5b3fa79d7abc",
+      "version_id": "d9e48425-0a6a-4bb3-85c0-b1947fa7d569",
+      "revision": 1,
+      "seq": 1
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/vaults/{vault_id}/changes",
+    "status": 200,
+    "query": {
+      "after": 0,
+      "limit": 25
+    },
+    "response": {
+      "changes": [
+        {
+          "operation_id": "f42a6a67-5253-4922-a3d7-922a67d89827",
+          "note_id": "bbc4ca28-25c2-4c0f-abe5-5b3fa79d7abc",
+          "base_revision": 0,
+          "payload": {
+            "version_id": "d9e48425-0a6a-4bb3-85c0-b1947fa7d569",
+            "kind": "upsert",
+            "format_version": 1,
+            "writer_epoch": "4biGdC0cMCFK+ZN/qDeJJv+2tM8AEQ8oZ6NhvvT+cfQ=",
+            "nonce": "AAAAAAAAAAAAAAAB",
+            "ciphertext": "k1VrWVLedBlTo/XL6YqObmafEdEMWTKuwpLtuMzQ31vVbszOUOW3IKkN1rjlbCZRC8GRJe0PMGwto7kF5KuXYoZNtjgWi8MzXsF9e4KGDES32fINKiceuXi1lz1lWY6myA7Ifzmr8rF5+uMjCV16Pm/2mjarWpCT"
+          },
+          "seq": 1,
+          "device_id": "f241589b-2b7f-4fcb-afd8-e3d91589313f",
+          "revision": 1,
+          "accepted_at_ms": 1798108112850
+        }
+      ],
+      "next_cursor": 1,
+      "has_more": false
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/vaults/{vault_id}/changes",
+    "status": 400,
+    "query": {
+      "after": 8000,
+      "limit": 25
+    },
+    "response": {
+      "code": "invalid_cursor",
+      "message": "Указанный курсор отсутствует в журнале хранилища."
+    }
+  }
+]

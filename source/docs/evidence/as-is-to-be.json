@@ -1,0 +1,209 @@
+{
+  "environment": {
+    "os": "Windows-11-10.0.26300-SP0",
+    "python": "3.13.18",
+    "qt": "6.12.1",
+    "server": "packaged source code, HTTPS loopback"
+  },
+  "design": {
+    "notes": 10,
+    "body_bytes_each": 2048,
+    "warmup_pairs": 1,
+    "measured_pairs": 5,
+    "receiver_poll_ms": 3000,
+    "input": "scripted UI, no reading or human reaction time"
+  },
+  "summary": {
+    "manual": {
+      "median_ms": 644.041,
+      "min_ms": 613.751,
+      "max_ms": 725.438,
+      "actions_per_run": [
+        270
+      ],
+      "matching_notes_per_run": [
+        10
+      ]
+    },
+    "automatic": {
+      "median_ms": 3070.816,
+      "min_ms": 3043.47,
+      "max_ms": 3078.863,
+      "actions_per_run": [
+        1
+      ],
+      "matching_notes_per_run": [
+        10
+      ]
+    }
+  },
+  "paired_readings": [
+    {
+      "revision": 1,
+      "warmup": true,
+      "order": [
+        "manual",
+        "automatic"
+      ],
+      "manual": {
+        "elapsed_ms": 774.006,
+        "actions": 270,
+        "matching_notes": 10,
+        "missing_notes": 0,
+        "duplicates": 0
+      },
+      "automatic": {
+        "elapsed_ms": 3072.149,
+        "actions": 1,
+        "matching_notes": 10,
+        "missing_notes": 0,
+        "duplicates": 0
+      }
+    },
+    {
+      "revision": 2,
+      "warmup": false,
+      "order": [
+        "automatic",
+        "manual"
+      ],
+      "automatic": {
+        "elapsed_ms": 3070.816,
+        "actions": 1,
+        "matching_notes": 10,
+        "missing_notes": 0,
+        "duplicates": 0
+      },
+      "manual": {
+        "elapsed_ms": 646.621,
+        "actions": 270,
+        "matching_notes": 10,
+        "missing_notes": 0,
+        "duplicates": 0
+      }
+    },
+    {
+      "revision": 3,
+      "warmup": false,
+      "order": [
+        "manual",
+        "automatic"
+      ],
+      "manual": {
+        "elapsed_ms": 616.103,
+        "actions": 270,
+        "matching_notes": 10,
+        "missing_notes": 0,
+        "duplicates": 0
+      },
+      "automatic": {
+        "elapsed_ms": 3078.863,
+        "actions": 1,
+        "matching_notes": 10,
+        "missing_notes": 0,
+        "duplicates": 0
+      }
+    },
+    {
+      "revision": 4,
+      "warmup": false,
+      "order": [
+        "automatic",
+        "manual"
+      ],
+      "automatic": {
+        "elapsed_ms": 3070.913,
+        "actions": 1,
+        "matching_notes": 10,
+        "missing_notes": 0,
+        "duplicates": 0
+      },
+      "manual": {
+        "elapsed_ms": 644.041,
+        "actions": 270,
+        "matching_notes": 10,
+        "missing_notes": 0,
+        "duplicates": 0
+      }
+    },
+    {
+      "revision": 5,
+      "warmup": false,
+      "order": [
+        "manual",
+        "automatic"
+      ],
+      "manual": {
+        "elapsed_ms": 613.751,
+        "actions": 270,
+        "matching_notes": 10,
+        "missing_notes": 0,
+        "duplicates": 0
+      },
+      "automatic": {
+        "elapsed_ms": 3043.47,
+        "actions": 1,
+        "matching_notes": 10,
+        "missing_notes": 0,
+        "duplicates": 0
+      }
+    },
+    {
+      "revision": 6,
+      "warmup": false,
+      "order": [
+        "automatic",
+        "manual"
+      ],
+      "automatic": {
+        "elapsed_ms": 3045.611,
+        "actions": 1,
+        "matching_notes": 10,
+        "missing_notes": 0,
+        "duplicates": 0
+      },
+      "manual": {
+        "elapsed_ms": 725.438,
+        "actions": 270,
+        "matching_notes": 10,
+        "missing_notes": 0,
+        "duplicates": 0
+      }
+    }
+  ],
+  "FR-15": {
+    "scenario": "temporary profile with untrusted test CA, then trusted transport",
+    "error": "Проверка TLS сервиса не пройдена. Проверьте адрес и CA. В очереди: 10.",
+    "retry_button": "Проверить сервис",
+    "final_status": "Обмен выполнен. В очереди: 0.",
+    "queue_preserved": 10,
+    "matching_notes_after_retry": 10
+  },
+  "NFR-06": {
+    "platform": "offscreen",
+    "screen_logical_pixels": [
+      1366,
+      768
+    ],
+    "device_pixel_ratio": 1.0,
+    "window_client_logical_pixels": [
+      1366,
+      768
+    ],
+    "visible_controls": [
+      "search",
+      "notes",
+      "title",
+      "body",
+      "tags",
+      "save"
+    ],
+    "shortcuts": [
+      "Ctrl+N",
+      "Ctrl+S",
+      "Ctrl+F",
+      "Ctrl+L"
+    ],
+    "physical_display_checked": false
+  }
+}

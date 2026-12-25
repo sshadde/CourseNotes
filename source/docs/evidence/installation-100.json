@@ -1,0 +1,35 @@
+{
+  "ok": true,
+  "python_frozen": true,
+  "qt_platform": "windows",
+  "device_pixel_ratio": 1.0,
+  "screen_logical_pixels": [
+    1920,
+    1200
+  ],
+  "model_sha256": "47150c468651eb32d980e78985c9c6b7b6f985cfe902eed3523a07957d650638",
+  "model_answers": [
+    "Учёба",
+    "Поездки",
+    "Покупки",
+    "Спорт",
+    null
+  ],
+  "keyboard": [
+    "Ctrl+N",
+    "Ctrl+S",
+    "Ctrl+F",
+    "Ctrl+L"
+  ],
+  "frame_logical_pixels": [
+    1280,
+    738
+  ],
+  "primary_controls_inside_window": true,
+  "reopen": true,
+  "wrong_password_unchanged": true,
+  "network_calls": 0,
+  "normal_entry_point_started": true,
+  "separate_working_directory": true,
+  "bundle_copied_outside_project": true
+}
