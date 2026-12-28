@@ -58,7 +58,7 @@ def measure(app):
     with TemporaryDirectory() as root:
         store = VaultStore(Path(root) / "notes.sqlite3")
         notes = VaultNotes.start(store, "Синтетический пароль замера", create=True)
-        window = NotesWindow(notes, secure=True)
+        window = NotesWindow(notes)
         window.show()
         window._new_note()
         widget = window.tag_suggestion

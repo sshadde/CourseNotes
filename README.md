@@ -11,7 +11,7 @@
 
 ## Запуск
 
-**Готовая сборка.** Распакуйте `CourseNotes-Windows-x64.zip` целиком и запустите `CourseNotes\CourseNotes.exe`. Руководство пользователя находится в файле `START.md` внутри архива.
+**Готовая сборка.** Распакуйте [архив для Windows x64](CourseNotes-Windows-x64.zip) целиком и запустите `CourseNotes\CourseNotes.exe`. Руководство пользователя находится в файле `START.md` внутри архива.
 
 **Из исходников.** Требуется Python 3.13 x64. Откройте PowerShell в корне репозитория.
 
@@ -57,3 +57,4 @@ python -m venv .venv
 
 - [Сценарии использования](source/docs/scenarios.md) и [матрица приёмки](source/docs/traceability.md).
 - [Описание архитектуры](source/docs/stages/02-design/README.md) и [результаты испытаний](source/docs/stages/04-tests/README.md).
+- [Пояснительная записка PDF](<Пояснительная записка.pdf>) | [DOCX](<Пояснительная записка.docx>).
